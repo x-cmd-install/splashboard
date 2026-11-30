@@ -33,27 +33,27 @@ Total: **111,260** lines of code across **306** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.10.4` (2026-11-07)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-11-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 235 · **Forks**: 4 · **Open issues**: 68 · **Contributors**: 5
+- **Stars**: 236 · **Forks**: 4 · **Open issues**: 68 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 305 · **Open PRs**: 0 · **Closed issues**: 55 · **Open issues**: 13 · **Commits**: 1297
+- **Releases**: 28 · **Merged PRs**: 313 · **Open PRs**: 1 · **Closed issues**: 55 · **Open issues**: 13 · **Commits**: 1313
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 20 | 0 | 0 | 0 | 18 |
-| last60d | 2026-09-30 | 2 | 38 | 0 | 0 | 0 | 42 |
-| 90d | 2026-08-31 | 3 | 57 | 0 | 2 | 0 | 62 |
-| last180d | 2026-06-02 | 6 | 120 | 0 | 2 | 2 | 137 |
-| 360d | 2025-12-04 | 28 | 305 | 0 | 55 | 13 | 988 |
-| last720d | 2024-12-09 | 28 | 305 | 0 | 55 | 13 | 1297 |
+| 30d | 2026-10-31 | 1 | 27 | 1 | 0 | 0 | 26 |
+| last60d | 2026-10-01 | 2 | 46 | 1 | 0 | 0 | 50 |
+| 90d | 2026-09-01 | 3 | 65 | 1 | 2 | 0 | 70 |
+| last180d | 2026-06-03 | 6 | 128 | 1 | 2 | 2 | 145 |
+| 360d | 2025-12-05 | 28 | 313 | 1 | 55 | 13 | 996 |
+| last720d | 2024-12-10 | 28 | 313 | 1 | 55 | 13 | 1313 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for splashboard lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:06:16Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:55:52Z._
