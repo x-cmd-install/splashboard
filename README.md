@@ -14,13 +14,13 @@ x install splashboard
 
 ## Code insight
 
-Total: **111,260** lines of code across **306** files in the top 5 languages.
+Total: **111,317** lines of code across **307** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 100,209 | 1,553 | 9,495 | 272 |
+| Rust | 100,265 | 1,553 | 9,502 | 273 |
 | Json | 8,336 | 0 | 0 | 4 |
-| Toml | 1,912 | 423 | 349 | 23 |
+| Toml | 1,913 | 423 | 349 | 23 |
 | Sh | 231 | 24 | 48 | 4 |
 | JavaScript | 161 | 24 | 13 | 3 |
 
@@ -33,7 +33,7 @@ Total: **111,260** lines of code across **306** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.10.4` (2026-11-07)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 5
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **111,260** lines of code across **306** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 313 · **Open PRs**: 1 · **Closed issues**: 55 · **Open issues**: 13 · **Commits**: 1313
+- **Releases**: 28 · **Merged PRs**: 314 · **Open PRs**: 1 · **Closed issues**: 55 · **Open issues**: 13 · **Commits**: 1316
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 27 | 1 | 0 | 0 | 26 |
-| last60d | 2026-10-01 | 2 | 46 | 1 | 0 | 0 | 50 |
-| 90d | 2026-09-01 | 3 | 65 | 1 | 2 | 0 | 70 |
-| last180d | 2026-06-03 | 6 | 128 | 1 | 2 | 2 | 145 |
-| 360d | 2025-12-05 | 28 | 313 | 1 | 55 | 13 | 996 |
-| last720d | 2024-12-10 | 28 | 313 | 1 | 55 | 13 | 1313 |
+| 30d | 2026-11-01 | 1 | 24 | 1 | 0 | 0 | 28 |
+| last60d | 2026-10-02 | 2 | 47 | 1 | 0 | 0 | 52 |
+| 90d | 2026-09-02 | 3 | 65 | 1 | 2 | 0 | 72 |
+| last180d | 2026-06-04 | 6 | 128 | 1 | 2 | 1 | 147 |
+| 360d | 2025-12-06 | 28 | 314 | 1 | 55 | 13 | 998 |
+| last720d | 2024-12-11 | 28 | 314 | 1 | 55 | 13 | 1316 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for splashboard lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:55:52Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:50:51Z._
