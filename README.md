@@ -38,22 +38,22 @@ Total: **111,317** lines of code across **307** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 236 · **Forks**: 4 · **Open issues**: 68 · **Contributors**: 5
+- **Stars**: 237 · **Forks**: 5 · **Open issues**: 68 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 314 · **Open PRs**: 1 · **Closed issues**: 55 · **Open issues**: 13 · **Commits**: 1316
+- **Releases**: 28 · **Merged PRs**: 314 · **Open PRs**: 5 · **Closed issues**: 55 · **Open issues**: 13 · **Commits**: 1316
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 22 | 1 | 0 | 0 | 20 |
-| last60d | 2026-10-07 | 2 | 43 | 1 | 0 | 0 | 46 |
-| 90d | 2026-09-07 | 3 | 61 | 1 | 2 | 0 | 65 |
-| last180d | 2026-06-09 | 6 | 123 | 1 | 2 | 0 | 136 |
-| 360d | 2025-12-11 | 28 | 314 | 1 | 55 | 13 | 998 |
-| last720d | 2024-12-16 | 28 | 314 | 1 | 55 | 13 | 1316 |
+| 30d | 2026-11-08 | 0 | 20 | 5 | 0 | 0 | 20 |
+| last60d | 2026-10-09 | 2 | 42 | 5 | 0 | 0 | 46 |
+| 90d | 2026-09-09 | 3 | 61 | 5 | 2 | 0 | 65 |
+| last180d | 2026-06-11 | 5 | 122 | 5 | 2 | 0 | 136 |
+| 360d | 2025-12-13 | 28 | 314 | 5 | 55 | 13 | 998 |
+| last720d | 2024-12-18 | 28 | 314 | 5 | 55 | 13 | 1316 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for splashboard lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:12:39Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:48:35Z._
