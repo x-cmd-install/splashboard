@@ -33,27 +33,27 @@ Total: **111,317** lines of code across **307** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.10.4` (2026-11-07)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-13
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 237 · **Forks**: 5 · **Open issues**: 69 · **Contributors**: 5
+- **Stars**: 238 · **Forks**: 5 · **Open issues**: 69 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 318 · **Open PRs**: 1 · **Closed issues**: 55 · **Open issues**: 14 · **Commits**: 1325
+- **Releases**: 28 · **Merged PRs**: 323 · **Open PRs**: 1 · **Closed issues**: 55 · **Open issues**: 14 · **Commits**: 1335
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 23 | 1 | 0 | 1 | 22 |
-| last60d | 2026-10-14 | 1 | 43 | 1 | 0 | 1 | 43 |
-| 90d | 2026-09-14 | 2 | 60 | 1 | 2 | 1 | 64 |
-| last180d | 2026-06-16 | 4 | 122 | 1 | 2 | 1 | 134 |
-| 360d | 2025-12-18 | 28 | 318 | 1 | 55 | 14 | 1002 |
-| last720d | 2024-12-23 | 28 | 318 | 1 | 55 | 14 | 1325 |
+| 30d | 2026-11-14 | 0 | 28 | 1 | 0 | 1 | 27 |
+| last60d | 2026-10-15 | 1 | 48 | 1 | 0 | 1 | 48 |
+| 90d | 2026-09-15 | 2 | 64 | 1 | 2 | 1 | 69 |
+| last180d | 2026-06-17 | 4 | 127 | 1 | 2 | 1 | 139 |
+| 360d | 2025-12-19 | 28 | 323 | 1 | 55 | 14 | 1007 |
+| last720d | 2024-12-24 | 28 | 323 | 1 | 55 | 14 | 1335 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for splashboard lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:08:27Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:50:27Z._
