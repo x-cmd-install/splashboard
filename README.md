@@ -48,12 +48,12 @@ Total: **111,323** lines of code across **307** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 27 | 0 | 0 | 1 | 28 |
-| last60d | 2026-10-16 | 1 | 48 | 0 | 0 | 1 | 49 |
-| 90d | 2026-09-16 | 2 | 65 | 0 | 2 | 1 | 70 |
-| last180d | 2026-06-18 | 4 | 128 | 0 | 2 | 1 | 140 |
-| 360d | 2025-12-20 | 28 | 324 | 0 | 55 | 14 | 1008 |
-| last720d | 2024-12-25 | 28 | 324 | 0 | 55 | 14 | 1337 |
+| 30d | 2026-11-16 | 0 | 27 | 0 | 0 | 1 | 28 |
+| last60d | 2026-10-17 | 1 | 48 | 0 | 0 | 1 | 49 |
+| 90d | 2026-09-17 | 2 | 65 | 0 | 2 | 1 | 70 |
+| last180d | 2026-06-19 | 4 | 128 | 0 | 2 | 1 | 140 |
+| 360d | 2025-12-21 | 28 | 324 | 0 | 55 | 14 | 1008 |
+| last720d | 2024-12-26 | 28 | 324 | 0 | 55 | 14 | 1337 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for splashboard lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:26:24Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:27:32Z._
