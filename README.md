@@ -38,7 +38,7 @@ Total: **111,323** lines of code across **307** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 238 · **Forks**: 7 · **Open issues**: 69 · **Contributors**: 5
+- **Stars**: 239 · **Forks**: 7 · **Open issues**: 69 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **111,323** lines of code across **307** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 27 | 0 | 0 | 1 | 28 |
-| last60d | 2026-10-18 | 1 | 42 | 0 | 0 | 1 | 49 |
-| 90d | 2026-09-18 | 2 | 65 | 0 | 2 | 1 | 70 |
-| last180d | 2026-06-20 | 4 | 128 | 0 | 2 | 1 | 140 |
-| 360d | 2025-12-22 | 28 | 324 | 0 | 55 | 14 | 1008 |
-| last720d | 2024-12-27 | 28 | 324 | 0 | 55 | 14 | 1337 |
+| 30d | 2026-11-18 | 0 | 26 | 0 | 0 | 1 | 28 |
+| last60d | 2026-10-19 | 1 | 42 | 0 | 0 | 1 | 49 |
+| 90d | 2026-09-19 | 2 | 65 | 0 | 0 | 1 | 70 |
+| last180d | 2026-06-21 | 4 | 123 | 0 | 2 | 1 | 140 |
+| 360d | 2025-12-23 | 28 | 324 | 0 | 55 | 14 | 1008 |
+| last720d | 2024-12-28 | 28 | 324 | 0 | 55 | 14 | 1337 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for splashboard lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:41:05Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:00:34Z._
