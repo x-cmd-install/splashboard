@@ -42,18 +42,18 @@ Total: **111,323** lines of code across **307** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 324 · **Open PRs**: 0 · **Closed issues**: 55 · **Open issues**: 14 · **Commits**: 1337
+- **Releases**: 28 · **Merged PRs**: 324 · **Open PRs**: 7 · **Closed issues**: 55 · **Open issues**: 14 · **Commits**: 1337
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 24 | 0 | 0 | 1 | 20 |
-| last60d | 2026-10-21 | 1 | 42 | 0 | 0 | 1 | 46 |
-| 90d | 2026-09-21 | 2 | 61 | 0 | 0 | 1 | 68 |
-| last180d | 2026-06-23 | 4 | 122 | 0 | 2 | 1 | 127 |
-| 360d | 2025-12-25 | 28 | 324 | 0 | 55 | 14 | 1008 |
-| last720d | 2024-12-30 | 28 | 324 | 0 | 55 | 14 | 1337 |
+| 30d | 2026-11-21 | 0 | 23 | 7 | 0 | 1 | 20 |
+| last60d | 2026-10-22 | 1 | 42 | 7 | 0 | 1 | 46 |
+| 90d | 2026-09-22 | 2 | 61 | 7 | 0 | 1 | 68 |
+| last180d | 2026-06-24 | 4 | 121 | 7 | 2 | 1 | 127 |
+| 360d | 2025-12-26 | 28 | 324 | 7 | 55 | 14 | 1008 |
+| last720d | 2024-12-31 | 28 | 324 | 7 | 55 | 14 | 1337 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for splashboard lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:43:33Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:18Z._
