@@ -14,11 +14,11 @@ x install splashboard
 
 ## Code insight
 
-Total: **111,323** lines of code across **307** files in the top 5 languages.
+Total: **111,322** lines of code across **307** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 100,265 | 1,553 | 9,502 | 273 |
+| Rust | 100,264 | 1,553 | 9,502 | 273 |
 | Json | 8,342 | 0 | 0 | 4 |
 | Toml | 1,913 | 423 | 349 | 23 |
 | Sh | 231 | 24 | 48 | 4 |
@@ -33,7 +33,7 @@ Total: **111,323** lines of code across **307** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.10.4` (2026-11-07)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 - **Assets in release**: 5
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **111,323** lines of code across **307** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 331 · **Open PRs**: 3 · **Closed issues**: 55 · **Open issues**: 14 · **Commits**: 1357
+- **Releases**: 28 · **Merged PRs**: 333 · **Open PRs**: 3 · **Closed issues**: 55 · **Open issues**: 14 · **Commits**: 1362
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 26 | 3 | 0 | 1 | 17 |
-| last60d | 2026-10-28 | 1 | 46 | 3 | 0 | 1 | 45 |
-| 90d | 2026-09-28 | 2 | 66 | 3 | 0 | 1 | 70 |
-| last180d | 2026-06-30 | 3 | 122 | 3 | 2 | 1 | 131 |
-| 360d | 2026-01-01 | 28 | 331 | 3 | 55 | 14 | 1015 |
-| last720d | 2025-01-06 | 28 | 331 | 3 | 55 | 14 | 1357 |
+| 30d | 2026-11-29 | 0 | 20 | 3 | 0 | 1 | 19 |
+| last60d | 2026-10-30 | 1 | 48 | 3 | 0 | 1 | 47 |
+| 90d | 2026-09-30 | 2 | 66 | 3 | 0 | 1 | 72 |
+| last180d | 2026-07-02 | 3 | 123 | 3 | 2 | 1 | 133 |
+| 360d | 2026-01-03 | 28 | 333 | 3 | 55 | 14 | 1017 |
+| last720d | 2025-01-08 | 28 | 333 | 3 | 55 | 14 | 1362 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for splashboard lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:12Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:55:17Z._
